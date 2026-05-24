@@ -2,7 +2,7 @@
 require_once '../init.php';
 Authenticate::restrict(); 
 
-// 1. التأكد من وجود ID الحجز في الرابط
+
 if (!isset($_GET['id'])) {
     header("Location: dashboard.php");
     exit();
@@ -11,22 +11,19 @@ if (!isset($_GET['id'])) {
 $bookingId = $_GET['id'];
 $userId    = $_SESSION['user_id'];
 
-// 2. جلب بيانات الحجز الحالية عشان نعرضها في الفورم (باستخدام الميثود اللي ضفناها في الكلاس)
+
 $booking = $bookingObj->getById($bookingId, $userId);
 
-// لو الحجز مش موجود أو مش بتاع اليوزر ده
 if (!$booking) {
     header("Location: dashboard.php");
     exit();
 }
 
-// 3. معالجة البيانات لما اليوزر يضغط "Update"
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $title       = $_POST['title'];
     $description = $_POST['description'];
     $date        = $_POST['booking_date'];
 
-    // نداء ميثود التحديث الشاملة
     if ($bookingObj->update($bookingId, $userId, $title, $description, $date)) {
         header("Location: dashboard.php?msg=updated");
         exit();

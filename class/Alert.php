@@ -1,9 +1,6 @@
 <?php
 
 class Alert {
-    /**
-     * ميثود ثابتة (Static) عشان تناديها فوراً من غير ما تعمل new Alert
-     */
     public static function display($message, $type = "danger") {
         if (empty($message)) return "";
 

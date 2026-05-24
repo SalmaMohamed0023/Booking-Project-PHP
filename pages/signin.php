@@ -1,17 +1,17 @@
 <?php
 require_once '../init.php';
 
-// بنعرف الـ VS Code إن المتغيرات دي جاية من ملف init.php الرئيسي
+
 global $database, $conn;
 
-// كخطوة أمان إضافية للتأكد من القيمة
+
 if (isset($database) && !isset($conn)) {
     $conn = $database->conn;
 }
 
 include 'layout/header.php';
 
-// هنا الخط الأصفر المتعرج تحت $conn هيختفي تماماً
+
 $userObj = new User($conn);
 
 $message = "";

@@ -1,7 +1,7 @@
 <?php
 require_once '../init.php';
 
-// حماية الصفحة: لازم يكون مسجل دخول
+
 Authenticate::restrict();
 
 $message = "";
@@ -11,7 +11,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $title       = $_POST['title'];
     $description = $_POST['description'];
     $date        = $_POST['booking_date'];
-    $userId      = $_SESSION['user_id']; // بناخد الـ ID من السيسشن أوتوماتيك
+    $userId      = $_SESSION['user_id']; 
 
     if ($bookingObj->create($userId, $title, $description, $date)) {
         $message = "Success! Your appointment has been booked.";

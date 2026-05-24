@@ -1,10 +1,10 @@
 <?php
-// استدعاء ملف الـ init لضمان قراءة السيشن والـ Navbar
+
 require_once 'init.php'; 
 include 'pages/layout/header.php';
 ?>
 
-<!-- قسم الترحيب الرئيسي (Hero Section) -->
+
 <div class="container text-center my-5 py-5">
     <div class="row justify-content-center">
         <div class="col-md-8">
@@ -28,17 +28,17 @@ include 'pages/layout/header.php';
 
 <hr class="my-5 text-muted opacity-25">
 
-<!-- قسم المميزات الجديد (Features Section) اللي هيملى الفراغ بشكل شيك -->
+
 <div class="container pb-5">
     <h2 class="text-center mb-5 fw-bold" style="color: #2c3e50;">Why Choose Ehgezhaa?</h2>
     
     <div class="row g-4 text-center">
-        <!-- الميزة الأولى -->
-        <div class="col-md-4">
+
+    <div class="col-md-4">
             <div class="card h-100 border-0 shadow-sm p-4 bg-white rounded-3">
                 <div class="card-body">
-                    <!-- أيقونة بسيطة بالـ CSS -->
-                    <div class="mb-3 d-inline-block rounded-circle p-3" style="background-color: rgba(110, 198, 202, 0.1); color: #6ec6ca;">
+
+                <div class="mb-3 d-inline-block rounded-circle p-3" style="background-color: rgba(110, 198, 202, 0.1); color: #6ec6ca;">
                         <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-calendar-check" viewBox="0 0 16 16">
                             <path d="M10.854 7.146a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7.5 9.793l2.646-2.647a.5.5 0 0 1 .708 0z"/>
                             <path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5zM1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4H1z"/>
@@ -50,7 +50,7 @@ include 'pages/layout/header.php';
             </div>
         </div>
 
-        <!-- Mيزة الثانية -->
+
         <div class="col-md-4">
             <div class="card h-100 border-0 shadow-sm p-4 bg-white rounded-3">
                 <div class="card-body">
@@ -66,7 +66,7 @@ include 'pages/layout/header.php';
             </div>
         </div>
 
-        <!-- الميزة الثالثة -->
+
         <div class="col-md-4">
             <div class="card h-100 border-0 shadow-sm p-4 bg-white rounded-3">
                 <div class="card-body">

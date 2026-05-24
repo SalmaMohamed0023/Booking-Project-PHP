@@ -1,15 +1,15 @@
 <?php
-// 1. استدعاء المحرك الرئيسي للمشروع (الجلسات، قاعدة البيانات، الكلاسات)
+
 require_once '../init.php';
 
-// 2. حماية الصفحة: لو مفيش جلسة دخول (Session) يرجعه فوراً لصفحة الدخول
+
 Authenticate::restrict(); 
 
-// 3. جلب بيانات الحجوزات الخاصة بالمستخدم الحالي من قاعدة البيانات
+
 $userId = $_SESSION['user_id'];
 $myBookings = $bookingObj->getUserBookings($userId);
 
-// 4. استدعاء الهيدر (Bootstrap, CSS, Navbar)
+
 include 'layout/header.php';
 ?>
 
